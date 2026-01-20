@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../html css prjct/html css prjct"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "myproject2"
+	}
+}
